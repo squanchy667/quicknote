@@ -12,9 +12,9 @@
     "test": "vitest run",
     "dev": "tsx src/index.ts"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["cli", "notes", "quicknote", "terminal", "productivity"],
+  "author": "Ofek",
+  "license": "MIT",
   "dependencies": {
     "commander": "^12.1.0",
     "uuid": "^11.1.0"
